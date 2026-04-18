@@ -2,6 +2,8 @@
 
 내 서비스 URL을 입력하면, 내 서비스에 대해 솔직한 피드백을 돌려주는 서비스입니다.
 
+**🌐 Live Demo:** https://roast-my-site-navy.vercel.app
+
 > ⚠️ **데모용입니다.** 실제 AI 분석은 동작하지 않으며, 결과는 하드코딩된 목(mock) 데이터로 반환됩니다.
 > 이 레포는 `url-to-skill` 스킬을 테스트하기 위한 샘플 서비스입니다.
 
@@ -28,4 +30,6 @@ npm run dev
 
 ## 배포
 
-Vercel에 이 레포를 연결만 하면 끝. 환경변수도 필요 없습니다.
+Vercel에 배포되어 있습니다 → https://roast-my-site-navy.vercel.app
+
+`main` 브랜치에 push하면 자동으로 프로덕션 재배포됩니다. 환경변수 설정 불필요.
